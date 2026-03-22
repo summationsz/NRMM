@@ -1,0 +1,97 @@
+================================================================================
+NEWTON-RAPHSON_TCA_8PARAMS - COMPREHENSIVE ANALYSIS REPORT
+================================================================================
+
+Organism: B. subtilis
+Method: Newton-Raphson_Tca_8params
+Date: 2026-03-20 12:13:11
+Parameters Estimated: 8
+
+--------------------------------------------------------------------------------
+PERFORMANCE METRICS
+--------------------------------------------------------------------------------
+Elapsed Time: 1.09 seconds
+Iterations: 21
+Accuracy per Second: 90.4463
+
+--------------------------------------------------------------------------------
+ERROR STATISTICS (COMPREHENSIVE)
+--------------------------------------------------------------------------------
+Mean Relative Error: 1.14%
+Median Relative Error: 1.38%
+Std Dev Relative Error: 0.68%
+Min Relative Error: 0.03%
+Max Relative Error: 1.93%
+25th Percentile Error: 0.68%
+75th Percentile Error: 1.68%
+95th Percentile Error: 1.87%
+
+--------------------------------------------------------------------------------
+FIT QUALITY METRICS
+--------------------------------------------------------------------------------
+RMSE: 4.626445
+R²: 0.997828
+Correlation: 0.999829
+
+--------------------------------------------------------------------------------
+ACCURACY BREAKDOWN
+--------------------------------------------------------------------------------
+Parameters with <5% error: 100.0%
+Parameters with <10% error: 100.0%
+Parameters with <20% error: 100.0%
+
+--------------------------------------------------------------------------------
+PARAMETER-BY-PARAMETER RESULTS
+--------------------------------------------------------------------------------
+
+CS_Vmax:
+  True: 480.000000
+  Estimated: 489.262355
+  Error: 1.93%
+  Quality: ★★★ Excellent
+
+ACO_Vmax:
+  True: 380.000000
+  Estimated: 383.245162
+  Error: 0.85%
+  Quality: ★★★ Excellent
+
+ICDH_Vmax:
+  True: 320.000000
+  Estimated: 324.243288
+  Error: 1.33%
+  Quality: ★★★ Excellent
+
+KGDH_Vmax:
+  True: 330.000000
+  Estimated: 335.463416
+  Error: 1.66%
+  Quality: ★★★ Excellent
+
+SCS_Vmax:
+  True: 240.000000
+  Estimated: 244.221771
+  Error: 1.76%
+  Quality: ★★★ Excellent
+
+SDH_Vmax:
+  True: 190.000000
+  Estimated: 189.735288
+  Error: 0.14%
+  Quality: ★★★ Excellent
+
+FH_Vmax:
+  True: 175.000000
+  Estimated: 174.948187
+  Error: 0.03%
+  Quality: ★★★ Excellent
+
+MDH_Vmax:
+  True: 210.000000
+  Estimated: 206.973591
+  Error: 1.44%
+  Quality: ★★★ Excellent
+
+================================================================================
+END OF COMPREHENSIVE REPORT
+================================================================================

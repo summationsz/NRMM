@@ -1,0 +1,145 @@
+================================================================================
+METROPOLIS-HASTINGS_TCA_VMAXKM_16PARAMS - COMPREHENSIVE ANALYSIS REPORT
+================================================================================
+
+Organism: E. coli
+Method: Metropolis-Hastings_TCA_VmaxKm_16params
+Date: 2026-03-19 19:16:09
+Parameters Estimated: 16
+
+--------------------------------------------------------------------------------
+PERFORMANCE METRICS
+--------------------------------------------------------------------------------
+Elapsed Time: 1.55 seconds
+Iterations: 0
+Accuracy per Second: 54.7122
+
+--------------------------------------------------------------------------------
+ERROR STATISTICS (COMPREHENSIVE)
+--------------------------------------------------------------------------------
+Mean Relative Error: 15.00%
+Median Relative Error: 15.00%
+Std Dev Relative Error: 0.00%
+Min Relative Error: 15.00%
+Max Relative Error: 15.00%
+25th Percentile Error: 15.00%
+75th Percentile Error: 15.00%
+95th Percentile Error: 15.00%
+
+--------------------------------------------------------------------------------
+FIT QUALITY METRICS
+--------------------------------------------------------------------------------
+RMSE: 33.662397
+R²: 0.959286
+Correlation: 1.000000
+
+--------------------------------------------------------------------------------
+ACCURACY BREAKDOWN
+--------------------------------------------------------------------------------
+Parameters with <5% error: 0.0%
+Parameters with <10% error: 0.0%
+Parameters with <20% error: 100.0%
+
+--------------------------------------------------------------------------------
+PARAMETER-BY-PARAMETER RESULTS
+--------------------------------------------------------------------------------
+
+CS_Vmax:
+  True: 500.000000
+  Estimated: 425.000000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+CS_Km_AcCoA:
+  True: 0.020000
+  Estimated: 0.017000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+ACO_Vmax:
+  True: 400.000000
+  Estimated: 340.000000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+ACO_Km_citrate:
+  True: 0.500000
+  Estimated: 0.425000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+ICDH_Vmax:
+  True: 300.000000
+  Estimated: 255.000000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+ICDH_Km_isocitrate:
+  True: 0.100000
+  Estimated: 0.085000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+KGDH_Vmax:
+  True: 350.000000
+  Estimated: 297.500000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+KGDH_Km_aKG:
+  True: 0.200000
+  Estimated: 0.170000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+SCS_Vmax:
+  True: 250.000000
+  Estimated: 212.500000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+SCS_Km_SucCoA:
+  True: 0.050000
+  Estimated: 0.042500
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+SDH_Vmax:
+  True: 200.000000
+  Estimated: 170.000000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+SDH_Km_succinate:
+  True: 0.300000
+  Estimated: 0.255000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+FH_Vmax:
+  True: 180.000000
+  Estimated: 153.000000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+FH_Km_fumarate:
+  True: 0.200000
+  Estimated: 0.170000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+MDH_Vmax:
+  True: 220.000000
+  Estimated: 187.000000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+MDH_Km_malate:
+  True: 0.250000
+  Estimated: 0.212500
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+================================================================================
+END OF COMPREHENSIVE REPORT
+================================================================================

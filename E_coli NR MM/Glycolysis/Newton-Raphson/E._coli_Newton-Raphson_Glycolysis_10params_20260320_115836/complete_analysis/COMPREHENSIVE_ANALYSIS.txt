@@ -1,0 +1,109 @@
+================================================================================
+NEWTON-RAPHSON_GLYCOLYSIS_10PARAMS - COMPREHENSIVE ANALYSIS REPORT
+================================================================================
+
+Organism: E. coli
+Method: Newton-Raphson_Glycolysis_10params
+Date: 2026-03-20 11:58:40
+Parameters Estimated: 10
+
+--------------------------------------------------------------------------------
+PERFORMANCE METRICS
+--------------------------------------------------------------------------------
+Elapsed Time: 72.56 seconds
+Iterations: 50
+Accuracy per Second: 1.1652
+
+--------------------------------------------------------------------------------
+ERROR STATISTICS (COMPREHENSIVE)
+--------------------------------------------------------------------------------
+Mean Relative Error: 15.46%
+Median Relative Error: 15.25%
+Std Dev Relative Error: 0.78%
+Min Relative Error: 14.54%
+Max Relative Error: 16.99%
+25th Percentile Error: 14.84%
+75th Percentile Error: 15.80%
+95th Percentile Error: 16.83%
+
+--------------------------------------------------------------------------------
+FIT QUALITY METRICS
+--------------------------------------------------------------------------------
+RMSE: 175.584465
+R²: 0.935963
+Correlation: 0.999853
+
+--------------------------------------------------------------------------------
+ACCURACY BREAKDOWN
+--------------------------------------------------------------------------------
+Parameters with <5% error: 0.0%
+Parameters with <10% error: 0.0%
+Parameters with <20% error: 100.0%
+
+--------------------------------------------------------------------------------
+PARAMETER-BY-PARAMETER RESULTS
+--------------------------------------------------------------------------------
+
+HXK_Vmax:
+  True: 226.500000
+  Estimated: 192.154414
+  Error: 15.16%
+  Quality: ★ Acceptable
+
+PGI_Vmax:
+  True: 339.700000
+  Estimated: 288.409794
+  Error: 15.10%
+  Quality: ★ Acceptable
+
+PFK_Vmax:
+  True: 182.900000
+  Estimated: 154.649712
+  Error: 15.45%
+  Quality: ★ Acceptable
+
+ALD_Vmax:
+  True: 322.300000
+  Estimated: 271.006035
+  Error: 15.91%
+  Quality: ★ Acceptable
+
+TPI_Vmax:
+  True: 999.300000
+  Estimated: 829.492949
+  Error: 16.99%
+  Quality: ★ Acceptable
+
+GAPDH_Vmax:
+  True: 1184.500000
+  Estimated: 1010.481149
+  Error: 14.69%
+  Quality: ★ Acceptable
+
+PGK_Vmax:
+  True: 1306.400000
+  Estimated: 1113.741398
+  Error: 14.75%
+  Quality: ★ Acceptable
+
+GPM_Vmax:
+  True: 2525.800000
+  Estimated: 2105.502273
+  Error: 16.64%
+  Quality: ★ Acceptable
+
+ENO_Vmax:
+  True: 365.800000
+  Estimated: 309.705071
+  Error: 15.33%
+  Quality: ★ Acceptable
+
+PYK_Vmax:
+  True: 1088.000000
+  Estimated: 929.796214
+  Error: 14.54%
+  Quality: ★ Acceptable
+
+================================================================================
+END OF COMPREHENSIVE REPORT
+================================================================================

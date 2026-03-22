@@ -1,0 +1,109 @@
+================================================================================
+METROPOLIS-HASTINGS_GLYCOLYSIS_10PARAMS - COMPREHENSIVE ANALYSIS REPORT
+================================================================================
+
+Organism: Arabidopsis
+Method: Metropolis-Hastings_Glycolysis_10params
+Date: 2026-03-22 13:41:25
+Parameters Estimated: 10
+
+--------------------------------------------------------------------------------
+PERFORMANCE METRICS
+--------------------------------------------------------------------------------
+Elapsed Time: 12485.44 seconds
+Iterations: 0
+Accuracy per Second: 0.0078
+
+--------------------------------------------------------------------------------
+ERROR STATISTICS (COMPREHENSIVE)
+--------------------------------------------------------------------------------
+Mean Relative Error: 2.55%
+Median Relative Error: 1.45%
+Std Dev Relative Error: 2.86%
+Min Relative Error: 0.05%
+Max Relative Error: 9.28%
+25th Percentile Error: 0.76%
+75th Percentile Error: 2.67%
+95th Percentile Error: 8.02%
+
+--------------------------------------------------------------------------------
+FIT QUALITY METRICS
+--------------------------------------------------------------------------------
+RMSE: 32.861765
+R²: 0.996335
+Correlation: 0.998193
+
+--------------------------------------------------------------------------------
+ACCURACY BREAKDOWN
+--------------------------------------------------------------------------------
+Parameters with <5% error: 80.0%
+Parameters with <10% error: 100.0%
+Parameters with <20% error: 100.0%
+
+--------------------------------------------------------------------------------
+PARAMETER-BY-PARAMETER RESULTS
+--------------------------------------------------------------------------------
+
+HXK_Vmax:
+  True: 155.300000
+  Estimated: 158.116216
+  Error: 1.81%
+  Quality: ★★★ Excellent
+
+PGI_Vmax:
+  True: 280.500000
+  Estimated: 280.139295
+  Error: 0.13%
+  Quality: ★★★ Excellent
+
+PFK_Vmax:
+  True: 125.800000
+  Estimated: 128.691693
+  Error: 2.30%
+  Quality: ★★★ Excellent
+
+ALD_Vmax:
+  True: 245.900000
+  Estimated: 243.886258
+  Error: 0.82%
+  Quality: ★★★ Excellent
+
+TPI_Vmax:
+  True: 850.700000
+  Estimated: 929.635876
+  Error: 9.28%
+  Quality: ★★ Good
+
+GAPDH_Vmax:
+  True: 920.400000
+  Estimated: 860.758463
+  Error: 6.48%
+  Quality: ★★ Good
+
+PGK_Vmax:
+  True: 1100.600000
+  Estimated: 1108.808290
+  Error: 0.75%
+  Quality: ★★★ Excellent
+
+GPM_Vmax:
+  True: 1950.300000
+  Estimated: 1929.155673
+  Error: 1.08%
+  Quality: ★★★ Excellent
+
+ENO_Vmax:
+  True: 320.500000
+  Estimated: 320.346994
+  Error: 0.05%
+  Quality: ★★★ Excellent
+
+PYK_Vmax:
+  True: 780.400000
+  Estimated: 802.217660
+  Error: 2.80%
+  Quality: ★★★ Excellent
+
+================================================================================
+END OF COMPREHENSIVE REPORT
+================================================================================

@@ -1,0 +1,325 @@
+================================================================================
+METROPOLIS-HASTINGS_GLYCOLYSIS_COMPLETE_46PARAMS - COMPREHENSIVE ANALYSIS REPORT
+================================================================================
+
+Organism: E. coli
+Method: Metropolis-Hastings_Glycolysis_Complete_46params
+Date: 2026-03-19 18:40:48
+Parameters Estimated: 46
+
+--------------------------------------------------------------------------------
+PERFORMANCE METRICS
+--------------------------------------------------------------------------------
+Elapsed Time: 359.10 seconds
+Iterations: 0
+Accuracy per Second: 0.2367
+
+--------------------------------------------------------------------------------
+ERROR STATISTICS (COMPREHENSIVE)
+--------------------------------------------------------------------------------
+Mean Relative Error: 15.00%
+Median Relative Error: 15.00%
+Std Dev Relative Error: 0.00%
+Min Relative Error: 15.00%
+Max Relative Error: 15.00%
+25th Percentile Error: 15.00%
+75th Percentile Error: 15.00%
+95th Percentile Error: 15.00%
+
+--------------------------------------------------------------------------------
+FIT QUALITY METRICS
+--------------------------------------------------------------------------------
+RMSE: 104.626971
+R²: 0.973872
+Correlation: 1.000000
+
+--------------------------------------------------------------------------------
+ACCURACY BREAKDOWN
+--------------------------------------------------------------------------------
+Parameters with <5% error: 0.0%
+Parameters with <10% error: 0.0%
+Parameters with <20% error: 100.0%
+
+--------------------------------------------------------------------------------
+PARAMETER-BY-PARAMETER RESULTS
+--------------------------------------------------------------------------------
+
+ALD_Keq:
+  True: 0.069000
+  Estimated: 0.058650
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+ALD_Km_DHAP:
+  True: 2.400000
+  Estimated: 2.040000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+ALD_Km_F16BP:
+  True: 0.300000
+  Estimated: 0.255000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+ALD_Km_GAP:
+  True: 2.000000
+  Estimated: 1.700000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+ALD_Vmax:
+  True: 322.300000
+  Estimated: 273.955000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+ENO_Keq:
+  True: 6.700000
+  Estimated: 5.695000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+ENO_Km_2PG:
+  True: 0.040000
+  Estimated: 0.034000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+ENO_Km_PEP:
+  True: 0.500000
+  Estimated: 0.425000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+ENO_Vmax:
+  True: 365.800000
+  Estimated: 310.930000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+GAPDH_Km_GAP:
+  True: 0.390000
+  Estimated: 0.331500
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+GAPDH_Km_NAD:
+  True: 2.840000
+  Estimated: 2.414000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+GAPDH_Km_Pi:
+  True: 3.900000
+  Estimated: 3.315000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+GAPDH_Vmax:
+  True: 1184.500000
+  Estimated: 1006.825000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+GPM_Keq:
+  True: 0.190000
+  Estimated: 0.161500
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+GPM_Km_2PG:
+  True: 0.080000
+  Estimated: 0.068000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+GPM_Km_3PG:
+  True: 1.200000
+  Estimated: 1.020000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+GPM_Vmax:
+  True: 2525.800000
+  Estimated: 2146.930000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+HXK_Ki_G6P:
+  True: 0.040000
+  Estimated: 0.034000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+HXK_Ki_T6P:
+  True: 0.040000
+  Estimated: 0.034000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+HXK_Km_glucose:
+  True: 0.100000
+  Estimated: 0.085000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+HXK_Vmax:
+  True: 226.500000
+  Estimated: 192.525000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+PDC_Km_pyruvate:
+  True: 6.360000
+  Estimated: 5.406000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+PDC_Vmax:
+  True: 174.400000
+  Estimated: 148.240000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+PDC_n:
+  True: 1.900000
+  Estimated: 1.615000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+PFK_Ka_AMP:
+  True: 0.099500
+  Estimated: 0.084575
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+PFK_Ki_ATP:
+  True: 0.650000
+  Estimated: 0.552500
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+PFK_Km_ATP:
+  True: 0.710000
+  Estimated: 0.603500
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+PFK_Km_F6P:
+  True: 0.100000
+  Estimated: 0.085000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+PFK_Vmax:
+  True: 182.900000
+  Estimated: 155.465000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+PGI_Keq:
+  True: 0.290000
+  Estimated: 0.246500
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+PGI_Km_F6P:
+  True: 0.300000
+  Estimated: 0.255000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+PGI_Km_G6P:
+  True: 1.400000
+  Estimated: 1.190000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+PGI_Vmax:
+  True: 339.700000
+  Estimated: 288.745000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+PGK_Keq:
+  True: 3200.000000
+  Estimated: 2720.000000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+PGK_Km_13BPG:
+  True: 0.003000
+  Estimated: 0.002550
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+PGK_Km_ADP:
+  True: 0.200000
+  Estimated: 0.170000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+PGK_Vmax:
+  True: 1306.400000
+  Estimated: 1110.440000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+PYK_Ka_F16BP:
+  True: 0.190000
+  Estimated: 0.161500
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+PYK_Km_ADP:
+  True: 0.530000
+  Estimated: 0.450500
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+PYK_Km_PEP:
+  True: 0.140000
+  Estimated: 0.119000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+PYK_Vmax:
+  True: 1088.000000
+  Estimated: 924.800000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+PYK_n:
+  True: 4.000000
+  Estimated: 3.400000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+TPI_Keq:
+  True: 0.045000
+  Estimated: 0.038250
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+TPI_Km_DHAP:
+  True: 1.200000
+  Estimated: 1.020000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+TPI_Km_GAP:
+  True: 1.200000
+  Estimated: 1.020000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+TPI_Vmax:
+  True: 999.300000
+  Estimated: 849.405000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+================================================================================
+END OF COMPREHENSIVE REPORT
+================================================================================

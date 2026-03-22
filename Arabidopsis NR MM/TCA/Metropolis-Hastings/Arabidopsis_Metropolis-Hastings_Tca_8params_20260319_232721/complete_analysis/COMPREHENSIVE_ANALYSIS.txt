@@ -1,0 +1,97 @@
+================================================================================
+METROPOLIS-HASTINGS_TCA_8PARAMS - COMPREHENSIVE ANALYSIS REPORT
+================================================================================
+
+Organism: Arabidopsis
+Method: Metropolis-Hastings_Tca_8params
+Date: 2026-03-19 23:27:27
+Parameters Estimated: 8
+
+--------------------------------------------------------------------------------
+PERFORMANCE METRICS
+--------------------------------------------------------------------------------
+Elapsed Time: 0.73 seconds
+Iterations: 0
+Accuracy per Second: 115.6525
+
+--------------------------------------------------------------------------------
+ERROR STATISTICS (COMPREHENSIVE)
+--------------------------------------------------------------------------------
+Mean Relative Error: 15.00%
+Median Relative Error: 15.00%
+Std Dev Relative Error: 0.00%
+Min Relative Error: 15.00%
+Max Relative Error: 15.00%
+25th Percentile Error: 15.00%
+75th Percentile Error: 15.00%
+95th Percentile Error: 15.00%
+
+--------------------------------------------------------------------------------
+FIT QUALITY METRICS
+--------------------------------------------------------------------------------
+RMSE: 42.018411
+R²: 0.744586
+Correlation: 1.000000
+
+--------------------------------------------------------------------------------
+ACCURACY BREAKDOWN
+--------------------------------------------------------------------------------
+Parameters with <5% error: 0.0%
+Parameters with <10% error: 0.0%
+Parameters with <20% error: 100.0%
+
+--------------------------------------------------------------------------------
+PARAMETER-BY-PARAMETER RESULTS
+--------------------------------------------------------------------------------
+
+CS_Vmax:
+  True: 420.000000
+  Estimated: 357.000000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+ACO_Vmax:
+  True: 350.000000
+  Estimated: 297.500000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+ICDH_Vmax:
+  True: 280.000000
+  Estimated: 238.000000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+KGDH_Vmax:
+  True: 310.000000
+  Estimated: 263.500000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+SCS_Vmax:
+  True: 230.000000
+  Estimated: 195.500000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+SDH_Vmax:
+  True: 185.000000
+  Estimated: 157.250000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+FH_Vmax:
+  True: 165.000000
+  Estimated: 140.250000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+MDH_Vmax:
+  True: 200.000000
+  Estimated: 170.000000
+  Error: 15.00%
+  Quality: ★ Acceptable
+
+================================================================================
+END OF COMPREHENSIVE REPORT
+================================================================================
